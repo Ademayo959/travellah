@@ -11,7 +11,7 @@ const links = [
 export default function Hero() {
   return (
     <section id="home" className="p-3 sm:p-4">
-      <div className="relative isolate flex min-h-[640px] flex-col overflow-hidden rounded-[24px] text-white lg:min-h-[880px] lg:rounded-[32px]">
+      <div className="relative isolate flex min-h-[640px] flex-col overflow-hidden rounded-[24px] text-white lg:min-h-[96vh] lg:rounded-[32px]">
         <Photo src={images.hero} alt="Balinese temple on a lake" priority sizes="100vw" />
         <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/5 to-black/55" />
 
